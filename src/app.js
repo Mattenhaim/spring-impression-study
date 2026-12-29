@@ -119,15 +119,11 @@
     element("kite-red-imprint").setAttribute("opacity", (frame.print * launchProgress * .72).toFixed(3));
     setHotspotVisibility("type-block", frame.blockOpacity > .08);
     setHotspotVisibility("roller", (1 - frame.shine) > .08);
-    const kiteSwap = document.activeElement;
-    setHotspotVisibility("kite", launchProgress < .5);
-    setHotspotVisibility("flying-kite", launchProgress >= .5);
-    // Preserve keyboard focus when the kite moves behind the window bars.
-    if (kiteSwap === element("kite") && launchProgress >= .5) {
-      flyingKite.focus({ preventScroll: true });
-    } else if (kiteSwap === flyingKite && launchProgress < .5) {
-      element("kite").focus({ preventScroll: true });
-    }
+    // Expose the other copy before transferring focus across the window bars.
+    const outside = launchProgress >= .5;
+    const nextKite = outside ? "flying-kite" : "kite";
+    setHotspotVisibility(nextKite, true);
+    setHotspotVisibility(outside ? "kite" : "flying-kite", false, element(nextKite));
     setTranslate("type-block", frame.blockX, 360, -2 - frame.shine * 1.6);
     element("type-block").setAttribute("opacity", frame.blockOpacity.toFixed(3));
 
@@ -180,8 +176,12 @@
     }, 780);
   }
 
-  function setHotspotVisibility(id, visible) {
+  function setHotspotVisibility(id, visible, fallback = timeInput) {
     const target = element(id);
+    // Transfer focus before hiding a hotspot, including during timed playback.
+    if (!visible && document.activeElement === target) {
+      fallback.focus({ preventScroll: true });
+    }
     target.setAttribute("aria-hidden", visible ? "false" : "true");
     target.setAttribute("tabindex", visible ? "0" : "-1");
     target.style.pointerEvents = visible ? "auto" : "none";
@@ -262,8 +262,13 @@
     target.setAttribute("role", "button");
     target.setAttribute("aria-label", label);
     target.setAttribute("aria-describedby", "hotspot-help");
-    target.addEventListener("click", () => { stopPlaying(); transitionTo(stage); });
+    target.addEventListener("click", () => {
+      if (target.getAttribute("aria-hidden") === "true") return;
+      stopPlaying();
+      transitionTo(stage);
+    });
     target.addEventListener("keydown", (event) => {
+      if (target.getAttribute("aria-hidden") === "true") return;
       if (event.key === "Enter" || event.key === " ") {
         event.preventDefault();
         stopPlaying();

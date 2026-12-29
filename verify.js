@@ -50,7 +50,14 @@ function runAppInFakeDom() {
         }
       };
     }
-    setAttribute(name, value) { this.attributes.set(name, String(value)); }
+    focus() {
+      assert.notEqual(this.getAttribute("aria-hidden"), "true");
+      document.activeElement = this;
+    }
+    setAttribute(name, value) {
+      if (name === "aria-hidden" && value === "true") assert.notEqual(document.activeElement, this);
+      this.attributes.set(name, String(value));
+    }
     getAttribute(name) { return this.attributes.has(name) ? this.attributes.get(name) : null; }
     removeAttribute(name) { this.attributes.delete(name); }
     addEventListener(name, handler) {
@@ -138,11 +145,40 @@ function runAppInFakeDom() {
     stop.dispatch("click");
     assert.equal(Number(time.value), stage);
   });
-  make("roller").dispatch("click");
+  const block = make("type-block"), roller = make("roller"), kite = make("kite");
+  const jump = (key) => documentListeners.get("keydown")({
+    key, altKey: true, shiftKey: true, preventDefault() {}
+  });
+  // A hidden hotspot must not rewind the story.
+  roller.dispatch("click");
+  assert.equal(Number(time.value), 3);
+  time.dispatch("keydown", { key: "Home" });
+  roller.dispatch("click");
   assert.equal(Number(time.value), 1);
-  make("type-block").dispatch("keydown", { key: "Enter" });
+  block.focus();
+  block.dispatch("keydown", { key: "Enter" });
   assert.equal(Number(time.value), 0);
-  make("flying-kite").dispatch("keydown", { key: " " });
+  jump("ArrowRight");
+  assert.equal(document.activeElement, block);
+  jump("ArrowRight");
+  assert.equal(document.activeElement, time);
+  block.dispatch("keydown", { key: "Enter" });
+  assert.equal(Number(time.value), 2);
+  roller.focus();
+  jump("ArrowRight");
+  assert.equal(document.activeElement, time);
+  roller.dispatch("keydown", { key: " " });
+  assert.equal(Number(time.value), 3);
+  jump("ArrowLeft");
+  kite.focus();
+  kite.dispatch("keydown", { key: " " });
+  assert.equal(document.activeElement, flyer);
+  assert.equal(Number(time.value), 3);
+  jump("ArrowLeft");
+  assert.equal(document.activeElement, kite);
+  jump("ArrowRight");
+  assert.equal(document.activeElement, flyer);
+  flyer.dispatch("keydown", { key: " " });
   assert.equal(Number(time.value), 3);
   make("play-toggle").dispatch("click");
   assert.equal(make("play-toggle").getAttribute("aria-pressed"), "true");
@@ -151,12 +187,14 @@ function runAppInFakeDom() {
 
   // Advance a deterministic clock, without waiting 6.5 s in real time.
   make("play-toggle").dispatch("click");
+  block.focus();
   for (let n = 0; n < 162; n += 1) {
     elapsed += 40;
     for (const tick of intervals.values()) tick();
   }
   assert.equal(intervals.size, 1);
   assert.equal(Number(time.value), 2.99);
+  assert.equal(document.activeElement, time);
   assert.match(time.getAttribute("aria-valuetext"), /进度 2\.99 \/ 3$/);
   elapsed += 40;
   for (const tick of intervals.values()) tick();
