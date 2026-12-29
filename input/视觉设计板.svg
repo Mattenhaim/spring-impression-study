@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 680" role="img" aria-labelledby="title desc">
+  <title id="title">《把春天印出来》视觉设计板</title>
+  <desc id="desc">四格原创镜头草图、色板与层次说明：反字入版、滚墨、合纸压印、放风筝。</desc>
+  <defs>
+    <pattern id="board-grain" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M2 6l4-1m15 7 3 1m-9 11 4-1m12 4 2 1" stroke="#786849" stroke-width=".8" opacity=".25"/>
+      <circle cx="8" cy="19" r=".7" fill="#756649" opacity=".25"/>
+    </pattern>
+    <pattern id="mini-wood" width="32" height="12" patternUnits="userSpaceOnUse">
+      <path d="M0 3q13-3 30 0M3 9q13-3 27 0" fill="none" stroke="#392d22" stroke-width="1" opacity=".4"/>
+    </pattern>
+    <g id="mini-spring" fill="currentColor">
+      <path d="M-16-29Q-1-31 17-28L15-23Q0-25-15-23Z"/>
+      <path d="M-21-15Q0-18 21-14L20-8Q0-11-20-8Z"/>
+      <path d="M-28 0Q0-3 28 1L26 6Q0 4-27 6Z"/>
+      <path d="M0-36C-3-26-13-10-29 1Q-27 5-23 2C-12-9-3-25 5-34Z"/>
+      <path d="M6-9C10-2 16 10 20 20Q25 22 24 17C20 7 12-5 10-11Z"/>
+      <path d="M-20 8Q0 6 21 8L19 13Q0 11-19 14ZM-19 12Q-17 11-15 12L-14 29Q0 31 14 28L13 12Q16 11 19 13L18 29Q18 35 14 37Q8 38 8 32L-14 34Q-20 34-20 29Z"/>
+      <path d="M-14 22Q0 20 14 22L14 27Q0 25-14 28Z"/>
+    </g>
+    <g id="mini-press">
+      <path d="M31 31h104v10H31zM39 41h11v95H39zm77 0h11v95h-11z" fill="#987047" stroke="#25372f" stroke-width="3"/>
+      <path d="M22 135h121v11H22z" fill="#876442" stroke="#25372f" stroke-width="3"/>
+      <path d="M55 63h67v13H55z" fill="#705035" stroke="#25372f" stroke-width="2"/>
+      <path d="M85 55V37m0 5h32" fill="none" stroke="#25372f" stroke-width="5" stroke-linecap="round"/>
+      <path d="M61 82h58v47H61z" fill="#f5edd8" stroke="#907c5b" stroke-width="1.5"/>
+    </g>
+    <g id="mini-kite">
+      <path d="M0-27L20 0 0 27-20 0z" fill="#d9a84e" stroke="#25372f" stroke-width="2.5"/>
+      <path d="M0-27V27M-20 0H20M0 27q-12 15-1 20t0 18" fill="none" stroke="#37766a" stroke-width="2"/>
+      <path d="M-2 40l8 4-8 5" fill="none" stroke="#c86f59" stroke-width="2.5"/>
+    </g>
+  </defs>
+
+  <rect width="1000" height="680" fill="#eee5d0"/>
+  <rect width="1000" height="680" fill="url(#board-grain)"/>
+  <path d="M31 30h938v619H31z" fill="none" stroke="#25372f" stroke-width="1.5"/>
+  <path d="M39 38h922v603H39z" fill="none" stroke="#c7ad7d" stroke-width="1"/>
+  <g fill="#25372f" font-family="serif">
+    <text x="57" y="74" font-size="13" letter-spacing="4">城南印书局  /  春日簿</text>
+    <text x="57" y="121" font-size="35" letter-spacing="5">把春天印出来</text>
+    <text x="59" y="145" font-size="12" letter-spacing="2" fill="#75816c">手工套印 · 一页作坊叙事</text>
+  </g>
+  <g transform="translate(922 84) rotate(3)">
+    <path d="M-25-34h50v68h-50z" fill="none" stroke="#c86f59" stroke-width="2"/>
+    <text x="0" y="8" text-anchor="middle" font-family="serif" font-size="30" fill="#c86f59">春</text>
+    <text x="0" y="28" text-anchor="middle" font-family="serif" font-size="7" fill="#c86f59" letter-spacing="2">木版</text>
+  </g>
+  <path d="M59 163h882" stroke="#25372f" stroke-width="1"/>
+  <text x="61" y="184" fill="#75816c" font-family="sans-serif" font-size="10" letter-spacing="2">分镜输入 / 从反字到春信出窗</text>
+
+  <!-- 四格均是按主场景比例重新手绘的镜头输入 -->
+  <g transform="translate(58 203)">
+    <path d="M0 0h205v273H0z" fill="#e7dbc0" stroke="#25372f" stroke-width="1.5"/>
+    <path d="M10 10h185v190H10z" fill="#d6c49c" stroke="#9b8058"/>
+    <path d="M20 35h38v57H20z" fill="#acc0aa" stroke="#25372f" stroke-width="2"/>
+    <path d="M39 35v57M20 62h38" stroke="#5e4e38" stroke-width="3"/>
+    <use href="#mini-press" transform="translate(29 27)"/>
+    <path d="M97 139h61v42H97z" fill="#b58c59" stroke="#25372f" stroke-width="3"/>
+    <g transform="translate(127 160) scale(-.48 .48)" color="#efe1bd"><use href="#mini-spring"/></g>
+    <path d="M16 190q38-8 74 0t93 0" fill="none" stroke="#876442" stroke-width="3"/>
+    <text x="15" y="224" fill="#c86f59" font-family="serif" font-size="12">一 / 反字入版</text>
+    <text x="15" y="247" fill="#51614f" font-family="serif" font-size="11">镜像的春，先落在木上。</text>
+    <text x="15" y="264" fill="#887b60" font-family="sans-serif" font-size="9">木活字反刻 · 框内校字</text>
+  </g>
+  <g transform="translate(292 203)">
+    <path d="M0 0h205v273H0z" fill="#e7dbc0" stroke="#25372f" stroke-width="1.5"/>
+    <path d="M10 10h185v190H10z" fill="#d6c49c" stroke="#9b8058"/>
+    <path d="M20 35h38v57H20z" fill="#acc0aa" stroke="#25372f" stroke-width="2"/>
+    <path d="M39 35v57M20 62h38" stroke="#5e4e38" stroke-width="3"/>
+    <use href="#mini-press" transform="translate(29 27)"/>
+    <path d="M91 114q34-10 71 0l-4 18q-34 10-69 0z" fill="#31564b" stroke="#25372f" stroke-width="3"/>
+    <path d="M98 122h58" stroke="#b2c4a5" stroke-width="2"/>
+    <path d="M105 137l-10 17m53-17 8 16" stroke="#493522" stroke-width="3"/>
+    <g transform="translate(127 160) scale(-.48 .48)" color="#37685d"><use href="#mini-spring"/></g>
+    <circle cx="91" cy="143" r="2" fill="#25372f"/><circle cx="168" cy="148" r="1.5" fill="#25372f"/>
+    <text x="15" y="224" fill="#c86f59" font-family="serif" font-size="12">二 / 滚墨</text>
+    <text x="15" y="247" fill="#51614f" font-family="serif" font-size="11">滚筒压稳，墨才落在字面。</text>
+    <text x="15" y="264" fill="#887b60" font-family="sans-serif" font-size="9">滚筒过版 · 墨点飞起</text>
+  </g>
+  <g transform="translate(526 203)">
+    <path d="M0 0h205v273H0z" fill="#e7dbc0" stroke="#25372f" stroke-width="1.5"/>
+    <path d="M10 10h185v190H10z" fill="#d6c49c" stroke="#9b8058"/>
+    <path d="M20 35h38v57H20z" fill="#acc0aa" stroke="#25372f" stroke-width="2"/>
+    <path d="M39 35v57M20 62h38" stroke="#5e4e38" stroke-width="3"/>
+    <use href="#mini-press" transform="translate(29 27)"/>
+    <path d="M84 72h72v21H84z" fill="#705035" stroke="#25372f" stroke-width="2"/>
+    <path d="M92 78v12" stroke="#d7b67d" stroke-width="3"/>
+    <g transform="translate(127 133) scale(.48)" color="#c86f59" opacity=".74"><use href="#mini-spring"/></g>
+    <g transform="translate(121 135) scale(.48)" color="#25372f"><use href="#mini-spring"/></g>
+    <path d="M116 105h8m-4-4v8m42 0h8m-4-4v8" stroke="#c86f59" stroke-width="1.5"/>
+    <text x="15" y="224" fill="#c86f59" font-family="serif" font-size="12">三 / 合纸压印</text>
+    <text x="15" y="247" fill="#51614f" font-family="serif" font-size="11">朱砂重影慢慢对齐。</text>
+    <text x="15" y="264" fill="#887b60" font-family="sans-serif" font-size="9">纸纤维压痕 · 套色归位</text>
+  </g>
+  <g transform="translate(760 203)">
+    <path d="M0 0h182v273H0z" fill="#e7dbc0" stroke="#25372f" stroke-width="1.5"/>
+    <path d="M10 10h162v190H10z" fill="#d6c49c" stroke="#9b8058"/>
+    <path d="M20 35h38v57H20z" fill="#acc0aa" stroke="#25372f" stroke-width="2"/>
+    <path d="M39 35v57M20 62h38" stroke="#5e4e38" stroke-width="3"/>
+    <use href="#mini-press" transform="translate(7 27)"/>
+    <path d="M89 167q-10-38-31-64t-13-38" fill="none" stroke="#25372f" stroke-width="2" stroke-dasharray="2 2"/>
+    <g transform="translate(45 45) rotate(13) scale(1.25)"><use href="#mini-kite"/></g>
+    <path d="M117 139q12-8 20-3m-17 18q12-8 22-5" fill="none" stroke="#65856d" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M12 184q39-11 80 0t79-1" fill="none" stroke="#876442" stroke-width="3"/>
+    <text x="13" y="224" fill="#c86f59" font-family="serif" font-size="12">四 / 放风筝</text>
+    <text x="13" y="247" fill="#51614f" font-family="serif" font-size="11">纸鸢越过屋脊送春信。</text>
+    <text x="13" y="264" fill="#887b60" font-family="sans-serif" font-size="9">线从版台出发 · 风向右上</text>
+  </g>
+
+  <path d="M61 500h880" stroke="#25372f" stroke-width="1"/>
+  <text x="61" y="523" fill="#25372f" font-family="serif" font-size="12" letter-spacing="2">限色 / 雕版边缘不求机械齐整</text>
+  <g font-family="sans-serif" font-size="9" fill="#5d644f">
+    <rect x="61" y="539" width="31" height="22" fill="#eee5d0" stroke="#8f876f"/><text x="99" y="554">棉纸 #EEE5D0</text>
+    <rect x="206" y="539" width="31" height="22" fill="#25372f"/><text x="244" y="554">松烟墨 #25372F</text>
+    <rect x="374" y="539" width="31" height="22" fill="#876442"/><text x="412" y="554">旧木 #876442</text>
+    <rect x="521" y="539" width="31" height="22" fill="#37766a"/><text x="559" y="554">孔雀绿 #37766A</text>
+    <rect x="683" y="539" width="31" height="22" fill="#c86f59"/><text x="721" y="554">朱砂 #C86F59</text>
+    <rect x="828" y="539" width="31" height="22" fill="#d9a84e"/><text x="866" y="554">春金 #D9A84E</text>
+  </g>
+  <path d="M61 580h880" stroke="#25372f" stroke-width="1"/>
+  <g font-family="serif" fill="#51614f" font-size="11">
+    <text x="62" y="603">层次：窗外街影 → 机身 → 手和版 → 印纸 → 纸鸢与线</text>
+    <text x="62" y="624">交互：拖动时间轴连续观看；四个幕钮直达；键盘方向键与 Enter / 空格可操作。</text>
+  </g>
+  <text x="938" y="622" text-anchor="end" fill="#c86f59" font-family="serif" font-size="11" letter-spacing="1">设计输入 · 原创手绘路径</text>
+</svg>

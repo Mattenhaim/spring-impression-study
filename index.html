@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#20352d">
+  <meta name="description" content="一页关于反字、墨与春风的原创手绘版画动画。">
+  <title>把春天印出来｜一间城市印刷作坊</title>
+  <link rel="stylesheet" href="src/style.css">
+  <script defer src="src/story.js"></script>
+  <script defer src="src/app.js"></script>
+</head>
+<body>
+  <main class="folio" aria-labelledby="page-title">
+    <header class="masthead">
+      <div class="masthead-brand" aria-label="小城印书局，春日簿第一号">
+        <span class="seal" aria-hidden="true">印</span>
+        <span class="brand-copy"><b>小城印书局</b><small>春日簿 · 第一号</small></span>
+      </div>
+      <div class="heading-block">
+        <p class="eyebrow"><span>手作版画动画</span><i></i><span>城南 · 三月</span></p>
+        <h1 id="page-title">把春天印出来</h1>
+      </div>
+      <div class="edition-mark" aria-hidden="true"><span>第</span><b>01</b><span>春版</span></div>
+    </header>
+
+    <section class="scene-wrap" aria-label="城市老印刷作坊插画场景">
+      <div class="scene-topline" aria-hidden="true">
+        <span>一张纸的春日旅程</span><span class="topline-rule"></span><span>木活字 · 手工套印</span>
+      </div>
+      <svg id="workshop" class="workshop" viewBox="0 0 1000 560" role="group" aria-labelledby="scene-title scene-desc" preserveAspectRatio="xMidYMid slice">
+        <title id="scene-title">窗边的老印刷作坊</title>
+        <desc id="scene-desc">一位学徒在木印刷机旁装入反刻春字、滚墨、压纸。印成的纸页折成纸鸢，沿线越过早春街屋。</desc>
+        <defs>
+          <pattern id="paper-grain" width="38" height="38" patternUnits="userSpaceOnUse">
+            <path d="M3 8l4-.7M22 5l2.7 1M14 26l3-.5M30 31l2 1" stroke="#776346" stroke-width=".8" opacity=".28"/>
+            <circle cx="9" cy="20" r=".8" fill="#806d50" opacity=".22"/><circle cx="32" cy="13" r=".65" fill="#806d50" opacity=".25"/>
+          </pattern>
+          <pattern id="wood-grain" width="42" height="18" patternUnits="userSpaceOnUse">
+            <path d="M1 4c10-3 17 3 38-1M8 13c9-2 18 3 30 0" fill="none" stroke="#392c20" stroke-width="1.3" opacity=".32"/>
+          </pattern>
+          <pattern id="ink-stipple" width="10" height="10" patternUnits="userSpaceOnUse">
+            <circle cx="2" cy="2" r="1" fill="#1f312a" opacity=".45"/><circle cx="8" cy="7" r=".75" fill="#1f312a" opacity=".4"/>
+          </pattern>
+          <clipPath id="window-clip"><path d="M72 79Q72 55 98 55h176q25 0 25 24v211H72z"/></clipPath>
+          <clipPath id="sheet-clip"><path d="M512 265q14-5 32-3l119 7q8 1 7 10l-3 131q-1 12-11 13l-132-6q-12-1-12-14z"/></clipPath>
+          <filter id="soft-shadow" x="-30%" y="-30%" width="160%" height="170%">
+            <feGaussianBlur stdDeviation="5"/>
+          </filter>
+          <g id="spring-glyph" fill="currentColor">
+            <path d="M-24-39Q-2-42 25-38L23-32Q0-34-23-32Z"/>
+            <path d="M-31-21Q0-24 32-20L31-13Q0-16-30-14Z"/>
+            <path d="M-42-2Q0-6 42-1L40 6Q0 2-41 7Z"/>
+            <path d="M0-51C-4-37-20-14-43 1Q-41 7-36 3C-19-12-5-34 7-48Z"/>
+            <path d="M8-13C15-3 23 12 29 28Q36 31 35 24C30 9 20-8 15-15Z"/>
+            <path d="M-30 10Q0 7 31 10L29 16Q0 13-29 16ZM-29 14Q-27 12-24 14L-23 42Q0 44 21 41L20 14Q24 12 28 14L28 42Q28 48 22 51Q14 53 13 46L-23 48Q-30 48-30 42Z"/>
+            <path d="M-22 27Q0 25 21 27L21 34Q0 32-22 35Z"/>
+          </g>
+          <g id="kite-mark">
+            <path d="M0-42L31 0 0 42-31 0Z" fill="#d9a84e" stroke="#25372f" stroke-width="3"/>
+            <path d="M0-42V42M-31 0H31M0-42L8-7 0 0-10 8Z" fill="none" stroke="#37766a" stroke-width="2"/>
+            <path d="M0 42q-15 17-1 24t-2 25q18 9 8 25" fill="none" stroke="#25372f" stroke-width="2.6" stroke-linecap="round"/>
+            <path d="M-2 55l9 5-11 7M3 82l10 5-9 7" fill="none" stroke="#c86f59" stroke-width="3"/>
+          </g>
+        </defs>
+
+        <!-- 毛边纸与压印用的细小纸粒 -->
+        <rect width="1000" height="560" fill="#eee5d0"/>
+        <rect width="1000" height="560" fill="url(#paper-grain)" opacity=".78"/>
+        <path d="M0 0h1000v20q-15 4-29 0t-29 0-29 0-29 0-29 0-29 0-29 0-29 0-29 0-29 0-29 0-29 0-29 0-29 0-29 0-29 0-29 0-29 0-29 0-29 0-29 0-29 0-29 0-29 0-29 0-29 0-29 0-29 0-29 0-29 0-29 0-29 0-29 0-29 0-29 0-29 0-29 0v-20z" fill="#e8dec8" opacity=".8"/>
+
+        <!-- 窗外：春雾、旧街屋与一枝新芽 -->
+        <path d="M72 79Q72 55 98 55h176q25 0 25 24v211H72z" fill="#31483f" stroke="#25372f" stroke-width="8"/>
+        <g clip-path="url(#window-clip)">
+          <rect x="70" y="54" width="232" height="240" fill="#d8b66c"/>
+          <path d="M70 116q54-25 108-2t124-6v58q-55-10-98 3t-134-1z" fill="#b6c8b4"/>
+          <path d="M65 175q44-14 90 2t78-7 80 3v121H65z" fill="#788e79"/>
+          <path d="M68 206l28-26 28 26v87H68zM115 217l33-39 36 39v78h-69zM175 205l38-34 39 34v91h-77zM228 218l30-31 31 31v84h-61z" fill="#b66e55" stroke="#5b5744" stroke-width="3"/>
+          <path d="M88 206h15v21H88zm47 14h16v21h-16zm59-17h17v23h-17zm46 21h13v19h-13z" fill="#e5d39b"/>
+          <path d="M77 252h232M83 264h221" stroke="#d6bd8d" stroke-width="2" opacity=".68"/>
+          <circle cx="241" cy="101" r="20" fill="#e8c77b" opacity=".86"/>
+          <path d="M247 80q14 3 17 16" fill="none" stroke="#f1d799" stroke-width="2"/>
+          <path d="M100 173q20-16 39-13M200 151q20-14 47-7" fill="none" stroke="#f1dbac" stroke-width="4" stroke-linecap="round" opacity=".62"/>
+          <g id="flying-kite" opacity="0" transform="translate(788 340) rotate(-17)">
+            <use href="#kite-mark"/>
+            <g id="kite-red-imprint" transform="scale(.43)" color="#c86f59" opacity="0"><use href="#spring-glyph"/></g>
+          <g id="kite-imprint" transform="scale(.43)" color="#25372f" opacity="0"><use href="#spring-glyph"/></g>
+          </g>
+          <path d="M81 80v213M134 80v213M194 80v213M255 80v213M72 158h228" stroke="#5b4834" stroke-width="5" opacity=".86"/>
+          <path d="M83 96l27 10m55 19l19 9m-92 50l24 4m95 23l23-6" stroke="#efdfb8" stroke-width="2" opacity=".65"/>
+        </g>
+        <path d="M72 79Q72 55 98 55h176q25 0 25 24v211H72z" fill="none" stroke="#25372f" stroke-width="8"/>
+        <path d="M65 305h244M82 296l-10 18m216-18 14 18" stroke="#876442" stroke-width="8" stroke-linecap="round"/>
+        <path d="M90 305q-1 21-16 26m205-26q2 18 18 24" fill="none" stroke="#25372f" stroke-width="3"/>
+
+        <!-- 墙上挂着的小幅旧版与抽屉，交代作坊尺度 -->
+        <path d="M788 82q34-12 70 0v94q-37 12-70 0z" fill="#d5c6a5" stroke="#876442" stroke-width="4"/>
+        <path d="M800 96h47m-47 10h34" stroke="#8f7955" stroke-width="2"/>
+        <path d="M807 124h31v37h-31z" fill="#e9dfc6" stroke="#806744" stroke-width="1.5"/>
+        <g transform="translate(823 143) scale(.34)" color="#37766a"><use href="#spring-glyph"/></g>
+        <path d="M852 170q16 25 34 4" fill="none" stroke="#876442" stroke-width="2"/>
+        <path d="M832 67v-13m-9 13h18" stroke="#876442" stroke-width="2" stroke-linecap="round"/>
+        <path d="M860 247h97v71h-97z" fill="#9a754e" stroke="#25372f" stroke-width="5"/>
+        <path d="M865 255h89v58h-89z" fill="url(#wood-grain)"/>
+        <path d="M869 260h80m-80 15h80m-80 15h80" stroke="#d4b681" stroke-width="3" opacity=".72"/>
+        <path d="M885 260v54m26-54v54m26-54v54" stroke="#342b20" stroke-width="3" opacity=".65"/>
+        <path d="M876 237h68" stroke="#25372f" stroke-width="4" stroke-linecap="round"/>
+        <circle cx="887" cy="236" r="3" fill="#c86f59"/><circle cx="914" cy="236" r="3" fill="#d9a84e"/><circle cx="936" cy="236" r="3" fill="#37766a"/>
+
+        <!-- 油灯，旧木梁和细节刻线 -->
+        <path d="M526 18v37m-10 0h20m-15 0-16 31h42l-16-31" fill="none" stroke="#5b4c38" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M507 87q14-11 28 0l-4 8h-20z" fill="#c47a53" stroke="#25372f" stroke-width="2"/>
+        <path d="M520 84q4-12 7 0" fill="#e7bd62"/>
+        <path d="M334 66h384m-384 8h384" stroke="#9d8157" stroke-width="5" opacity=".58"/>
+        <path d="M344 67l22 2m24-3 16 2m165-2 30 1" stroke="#e9d9b7" stroke-width="2"/>
+
+        <!-- 木印刷机的支架和立柱 -->
+        <ellipse cx="555" cy="455" rx="286" ry="26" fill="#3c3023" opacity=".25" filter="url(#soft-shadow)"/>
+        <path d="M361 145q7-18 24-18h280q19 0 22 19l-12 19H374z" fill="#79583c" stroke="#25372f" stroke-width="6"/>
+        <path d="M375 148h298v14H375z" fill="url(#wood-grain)"/>
+        <path d="M395 160h39v230h-39zM613 160h38v230h-38z" fill="#986d43" stroke="#25372f" stroke-width="5"/>
+        <path d="M401 170h27v201h-27zM619 169h26v202h-26z" fill="url(#wood-grain)"/>
+        <path d="M391 197h45m-45 137h45m177-137h51m-51 137h51" stroke="#d1b27b" stroke-width="4"/>
+        <path d="M406 206v116m226-116v116" stroke="#493725" stroke-width="2" opacity=".58"/>
+        <path d="M375 382h287l27 31H348z" fill="#886541" stroke="#25372f" stroke-width="5"/>
+        <path d="M369 388h284l19 17H354z" fill="url(#wood-grain)"/>
+        <path d="M397 413v31m226-31v31" stroke="#25372f" stroke-width="7"/>
+        <path d="M376 443h282v13H376z" fill="#6e5036" stroke="#25372f" stroke-width="3"/>
+        <path d="M483 206h115v25H483z" fill="#b28a58" stroke="#25372f" stroke-width="4"/>
+        <path d="M493 214h94" stroke="#e2c58f" stroke-width="3"/>
+        <path d="M499 202v-45h85v45" fill="none" stroke="#5b402b" stroke-width="8" stroke-linejoin="round"/>
+        <path d="M510 154v-22m63 22v-22" stroke="#25372f" stroke-width="5"/>
+        <path d="M493 132h110l-12 18H503z" fill="#a37a4e" stroke="#25372f" stroke-width="4"/>
+        <path d="M505 138h86" stroke="#e2c58f" stroke-width="3"/>
+        <path d="M548 142v64" stroke="#3d3326" stroke-width="12"/>
+        <path d="M548 145v59" stroke="#b58d5d" stroke-width="3"/>
+        <g id="crank">
+          <circle cx="548" cy="177" r="14" fill="#c7a473" stroke="#25372f" stroke-width="4"/>
+          <path d="M548 177l53-28" stroke="#322b20" stroke-width="9" stroke-linecap="round"/>
+          <circle cx="602" cy="148" r="10" fill="#b28551" stroke="#25372f" stroke-width="4"/>
+          <path d="M602 148l21-18" stroke="#332b20" stroke-width="6" stroke-linecap="round"/>
+        </g>
+
+        <!-- 印纸：错版朱砂先偏开，第三幕收回套准 -->
+        <g id="sheet" class="paper-shift">
+          <path d="M512 265q14-5 32-3l119 7q8 1 7 10l-3 131q-1 12-11 13l-132-6q-12-1-12-14z" fill="#f7efd9" stroke="#907c5b" stroke-width="2.3"/>
+          <path d="M520 274l132 6m-133 127l136 5" stroke="#c9b894" stroke-width="1" opacity=".75"/>
+          <g clip-path="url(#sheet-clip)">
+            <g id="print-marks" class="print-marks">
+              <g id="misregister" transform="translate(11 -3)" color="#c86f59" opacity=".74"><use href="#spring-glyph" transform="translate(579 338) scale(1.34)"/></g>
+              <g id="ink-underprint" color="#25372f" opacity="0"><use href="#spring-glyph" transform="translate(579 338) scale(1.34)"/></g>
+              <g id="inked-print" color="#25372f" opacity="0"><use href="#spring-glyph" transform="translate(579 338) scale(1.34)"/></g>
+              <path d="M522 380q20 5 44 1m50 10 27 2" stroke="#37766a" stroke-width="1" opacity=".36"/>
+            </g>
+          </g>
+          <path d="M516 406q54 9 131 7" fill="none" stroke="#d6c8a9" stroke-width="2"/>
+          <path d="M518 279h10m-10 0v10m130-8h8m0 0v10m-132 116v-7m0 7h9m117 2h8v-9" fill="none" stroke="#c86f59" stroke-width="2" opacity=".68"/>
+        </g>
+
+        <!-- 纸面之后再画压板，让木头确实遮住纸并留下压印关系 -->
+        <g id="press-plate">
+          <path d="M450 245h211v27H450z" fill="#6f5036" stroke="#25372f" stroke-width="4"/>
+          <path d="M457 250h197v16H457z" fill="url(#wood-grain)"/>
+          <path d="M463 271h185v10H463z" fill="#c49d66" stroke="#25372f" stroke-width="2"/>
+          <path d="M470 277v9m164-9v9" stroke="#e3cb9b" stroke-width="2"/>
+        </g>
+
+        <!-- 两只手由画外袖子伸入，左手扶版，右袖沿肩到腕保持厚度 -->
+        <path id="left-sleeve-band" d="M-14 500C22 474 49 482 83 488L239 425Q260 417 279 426L286 449Q263 461 242 454L83 520C43 534 13 531-14 520Z" fill="#315c54" stroke="#25372f" stroke-width="4" stroke-linejoin="round"/>
+        <path id="left-forearm" d="M260 430Q300 390 390 368q17-4 23 10l5 11q-6 20-22 23-91 40-135 40-18-4-11-22Z" fill="#d7a17b" stroke="#25372f" stroke-width="4" stroke-linejoin="round"/>
+        <path id="left-elbow-fold" d="M252 425q8 10 20 13m-21-5 17 12" fill="none" stroke="#8f6548" stroke-width="2.4" stroke-linecap="round"/>
+        <path id="left-cuff" d="M251 422q10 12 19 30" fill="none" stroke="#e0c98b" stroke-width="3" stroke-linecap="round"/>
+        <path id="left-cuff-echo" d="M256 419q9 12 18 29" fill="none" stroke="#a9875a" stroke-width="1.6" stroke-linecap="round"/>
+        <g id="left-grip">
+          <path d="M410 360q12-13 22-6l16 11q7 6 3 12-4 6-12 2l-15-7-8 10q-6 4-12-2-5-6-1-12z" fill="#e0af87" stroke="#25372f" stroke-width="3"/>
+          <path d="M413 365l19 11m-21-5 18 13m1-16 15 9" fill="none" stroke="#9f674c" stroke-width="2" stroke-linecap="round"/>
+        </g>
+        <path id="right-sleeve-band" d="M1010 315Q975 287 928 296L852 383Q835 402 806 401L798 378Q817 365 839 367L908 295Z" fill="#315c54" stroke="#25372f" stroke-width="4" stroke-linejoin="round"/>
+        <path id="right-forearm" d="M830 385Q782 390 660 344l-15 10 2 22q107 61 186 59 18-7 7-22Z" fill="#d7a17b" stroke="#25372f" stroke-width="4" stroke-linejoin="round"/>
+        <path id="right-elbow-fold" d="M820 390q-7 9-20 10m21-3q-7 9-19 10" fill="none" stroke="#8f6548" stroke-width="2.4" stroke-linecap="round"/>
+        <path id="right-cuff" d="M835 367q-10 10-6 28" fill="none" stroke="#e0c98b" stroke-width="3" stroke-linecap="round"/>
+        <path id="right-cuff-echo" d="M840 367q-10 10-6 28" fill="none" stroke="#a9875a" stroke-width="1.6" stroke-linecap="round"/>
+        <g id="right-grip">
+          <path id="right-hand" d="M635 365Q642 352 655 356q8 2 8 9l13 6q7 4 3 10-3 5-9 2l-7-4 11 13q4 5-1 10-5 4-9-1l-12-11 8 14q3 6-2 9-6 3-9-3l-11-16 5 14q2 7-4 8-6 1-8-6l-8-21q-5-11 0-20z" fill="#e0af87" stroke="#25372f" stroke-width="3" stroke-linejoin="round"/>
+          <path d="M647 365q7-8 15-3 6 4 2 10l-8 8q-5 4-9 0-4-4 0-8l4-4q-6 4-10 1" fill="#e8b994" stroke="#25372f" stroke-width="2.2" stroke-linejoin="round"/>
+          <path d="M630 379q8-4 14 3m-8-13q8-4 15 2m-9 17q8-3 14 4" fill="none" stroke="#9f674c" stroke-width="1.8" stroke-linecap="round"/>
+        </g>
+
+        <!-- 木活字：正面字形左右反置，边侧带有手削的斜切口 -->
+        <g id="type-block" transform="translate(476 360) rotate(-2)">
+          <path d="M-59-39l13-11h109l-9 11z" fill="#c7a26c" stroke="#25372f" stroke-width="3"/>
+          <path d="M54-39l9-11v81l-9 11z" fill="#775435" stroke="#25372f" stroke-width="3"/>
+          <path d="M-59-39h113v81H-59z" fill="#b38a58" stroke="#25372f" stroke-width="4"/>
+          <path d="M-51-31h96v65h-96z" fill="url(#wood-grain)" stroke="#735335" stroke-width="1.4"/>
+          <g transform="translate(0 1) scale(-.60 .60)" color="#efe1bd"><use href="#spring-glyph"/></g>
+          <path d="M-46 37h87m-83-65 13-1m26-2 20 1" stroke="#ead3a2" stroke-width="2" opacity=".8"/>
+        </g>
+
+        <!-- 滚筒走过活字；弧面与木屑小点强调湿墨触感 -->
+        <g id="roller">
+          <path d="M-48-14q-2-15 11-16h80q13 1 10 16l-6 28q-2 12-14 13h-58q-13-1-15-14z" fill="#31564b" stroke="#25372f" stroke-width="4"/>
+          <path d="M-40-8h83m-86 11h83" stroke="#b2c4a5" stroke-width="2" opacity=".75"/>
+          <path d="M-32 19q30 8 62 0" stroke="#182922" stroke-width="3" opacity=".65"/>
+          <path d="M-14-16v29m20-28v30" stroke="#9ab39c" stroke-width="1.5" opacity=".65"/>
+          <path d="M-37 29v10m72-10v10" stroke="#493522" stroke-width="4"/>
+          <circle cx="-39" cy="43" r="5" fill="#c6a06c" stroke="#25372f" stroke-width="2"/><circle cx="37" cy="43" r="5" fill="#c6a06c" stroke="#25372f" stroke-width="2"/>
+        </g>
+        <g id="ink-specks" fill="#25372f" opacity=".65">
+          <circle cx="424" cy="319" r="2"/><circle cx="441" cy="309" r="1.5"/><circle cx="456" cy="317" r="1.2"/><path d="M405 325l5-7 2 8z"/>
+        </g>
+
+        <!-- 台面上的墨碟、木屑和折纸练习 -->
+        <path d="M75 463q29-20 58 0l-5 12H81z" fill="#b28a5d" stroke="#25372f" stroke-width="3"/>
+        <ellipse cx="104" cy="458" rx="26" ry="8" fill="#27372f" stroke="#25372f" stroke-width="2"/>
+        <path d="M87 458q16-7 32 0" stroke="#a1b39a" stroke-width="1.7"/>
+        <path d="M126 449l19-15 17 18-12 8z" fill="#d7c8a4" stroke="#25372f" stroke-width="2"/>
+        <path d="M145 434l-1 20m-10-11 19-1" stroke="#a18760" stroke-width="1.5"/>
+        <path d="M180 469q18-14 36 0l-6 9h-25z" fill="#c47559" stroke="#25372f" stroke-width="2"/>
+        <path d="M182 467q17-10 33 0" fill="none" stroke="#edc280" stroke-width="2"/>
+
+        <!-- 版台与前景桌沿，错开的墨迹用干刷短线表现 -->
+        <path d="M0 467q72-8 142 0t137 0q40-3 79 1v92H0z" fill="#856343" stroke="#25372f" stroke-width="5"/>
+        <path d="M0 478q89-8 175 0t177 0" fill="none" stroke="#c8a574" stroke-width="4"/>
+        <path d="M0 498h347m-347 8h98m95 0h154m-347 22h209m79 0h68" stroke="#4b3825" stroke-width="2" opacity=".42"/>
+        <path d="M31 485l38-2m145 2 27-3m45 21 29 1m-251 15 23-1" stroke="#ddbd8c" stroke-width="2" opacity=".6"/>
+        <path d="M687 449h313v111H687z" fill="#805d3d" stroke="#25372f" stroke-width="5"/>
+        <path d="M694 459h306v17H694z" fill="url(#wood-grain)"/>
+        <path d="M704 486h295m-296 12h295m-295 27h295" stroke="#c2a172" stroke-width="2" opacity=".46"/>
+        <path d="M730 470v79m210-76v78" stroke="#4a3624" stroke-width="3" opacity=".5"/>
+
+        <!-- 一根墨线牵起折纸，镜头四才离开窗框 -->
+        <path id="kite-thread" d="M708 431q64-26 92-65t35-116q5-44 23-62" fill="none" stroke="#25372f" stroke-width="2" stroke-dasharray="2 2"/>
+        <g id="kite" transform="translate(788 340) rotate(-17)">
+          <use href="#kite-mark"/>
+          <g id="kite-rest-red" transform="scale(.43)" color="#c86f59" opacity="0"><use href="#spring-glyph"/></g>
+          <g id="kite-rest-imprint" transform="scale(.43)" color="#25372f" opacity="0"><use href="#spring-glyph"/></g>
+        </g>
+        <path d="M750 142q10-6 19 0m26 14q9-6 17-1" fill="none" stroke="#65856d" stroke-width="3" stroke-linecap="round"/>
+        <path d="M770 174q11-8 21-4" fill="none" stroke="#65856d" stroke-width="2" stroke-linecap="round"/>
+
+        <!-- 印色校准十字与手绘边注 -->
+        <g class="registration-note" fill="none" stroke="#c86f59" stroke-width="1.5" opacity=".72">
+          <path d="M492 300h12m-6-6v12M663 305h12m-6-6v12M494 416h12m-6-6v12M663 419h12m-6-6v12"/>
+        </g>
+        <path d="M345 295q21-11 36-4m-35 9 19 1" fill="none" stroke="#a4774d" stroke-width="1.5" stroke-linecap="round" opacity=".72"/>
+        <text x="347" y="285" font-size="12" fill="#70563a" font-family="serif" transform="rotate(-4 347 285)">反字呀</text>
+        <path d="M716 321q17-13 32-9" fill="none" stroke="#a4774d" stroke-width="1.5" stroke-linecap="round" opacity=".72"/>
+        <text x="729" y="302" font-size="11" fill="#70563a" font-family="serif" transform="rotate(5 729 302)">风从这边来</text>
+      </svg>
+      <div class="scene-stamp" aria-hidden="true"><span>城南</span><b>春</b><span>手印</span></div>
+      <div class="scene-caption" id="scene-caption" aria-live="polite">
+          <span class="caption-index">一 / 四</span><span class="caption-copy">字在版上反着，印到纸上才会正。</span>
+      </div>
+    </section>
+
+    <section class="controls" aria-label="故事时间轴">
+      <div class="controls-heading">
+        <div><span class="controls-kicker">慢慢看</span><h2>四个印刷瞬间</h2></div>
+        <div class="control-actions">
+          <label class="tune-control" for="register-range">
+            <span>套色微调</span>
+            <input id="register-range" type="range" min="-12" max="12" step="1" value="0" aria-label="朱砂套色水平偏移">
+            <output id="register-value" for="register-range">0</output>
+          </label>
+          <button class="play-button" id="play-toggle" type="button" aria-label="播放故事">
+            <svg class="play-icon" viewBox="0 0 18 18" aria-hidden="true"><path d="M5 3.5v11l9-5.5z"/></svg>
+            <svg class="pause-icon" viewBox="0 0 18 18" aria-hidden="true"><path d="M5 3.5h3v11H5zm5 0h3v11h-3z"/></svg>
+            <span>自动翻页</span>
+          </button>
+        </div>
+      </div>
+      <div class="timeline" id="timeline">
+        <div class="track" aria-hidden="true"><span class="track-fill" id="track-fill"></span></div>
+        <input id="story-time" class="scrubber" type="range" min="0" max="3" step="0.01" value="0" aria-label="故事进度，左右方向键微调，Home 和 End 跳到首尾" aria-valuetext="第一幕，反字入版，进度 0.00 / 3">
+        <div class="scene-stops" role="group" aria-label="选择一幕">
+          <button class="scene-stop is-current" type="button" data-stage="0" aria-current="step"><span class="stop-number">一</span><span class="stop-copy"><b>反字入版</b><small>镜像排字</small></span></button>
+          <button class="scene-stop" type="button" data-stage="1"><span class="stop-number">二</span><span class="stop-copy"><b>滚墨</b><small>墨过木纹</small></span></button>
+          <button class="scene-stop" type="button" data-stage="2"><span class="stop-number">三</span><span class="stop-copy"><b>合纸压印</b><small>朱砂归位</small></span></button>
+          <button class="scene-stop" type="button" data-stage="3"><span class="stop-number">四</span><span class="stop-copy"><b>放风筝</b><small>春信出窗</small></span></button>
+        </div>
+        <p class="sr-only" id="hotspot-help">插画热点：木活字回到第一幕，滚筒查看第二幕，纸鸢查看第四幕。热点可用回车或空格激活。</p>
+      </div>
+    </section>
+
+    <footer class="folio-footer">
+      <p><span class="footer-star">✳</span> 版木留住一笔春意，风替我们把它送远。</p>
+      <span class="footer-colophon">手绘路径 · 原创构图 · 无外部素材</span>
+    </footer>
+  </main>
+</body>
+</html>
